@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://koch938.github.io/sitemap.xml
+Sitemap: https://svezhiy-razum.github.io/sitemap.xml
